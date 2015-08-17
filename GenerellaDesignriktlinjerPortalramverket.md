@@ -1,0 +1,89 @@
+
+# Generella designriktlinjer: Portalramverket 
+
+## Portalen 
+Portalen är den fungerande (körbara) tillämpningen av ramverket som byggts med syfte att skapa en ingång för den information och de funktioner som den enskilde behöver för att ha �?bättre koll på jobbet�?. 
+
+## Principdesign 
+Principdesignen för portalen består huvudsakligen av fyra delar; innehåll navigering, systemnamn och kortvägar/notifikationen. De tre sistnämnda är sådana som är återkommande oberoende var användaren befinner sig i applikationen. Aktuellt innehåll är däremot känsligt för var användaren befinner sig för tillfället. Den primära navigeringen i Portalen sker via flikar. 
+
+<br>[[http://lh6.ggpht.com/_mHREyZKezxI/Sp-fSEziBYI/AAAAAAAAAZs/q1yXtYZGC68/s800/Picture%2069.jpg]]
+<br>_Figur 1: Principdesign för Portalen_
+
+## Struktur 
+<br>[[http://lh3.ggpht.com/_mHREyZKezxI/Sp-fSL5flgI/AAAAAAAAAZw/fhQ9t33Lq00/s800/Picture%2070.jpg]]
+<br>_Figur 2: Flikar i Portalen_
+
+Portalen består av ett antal flikar, såsom �?Mitt jobb�?, �?Hitta�? och �?Egna inställningar�?. För respektive flik finns det olika typer av innehåll. De olika flikarna och dess innehåll beskrivs i följande stycken.
+
+### Startsida 
+
+<br>[[http://lh6.ggpht.com/_mHREyZKezxI/Sp-fSucMxzI/AAAAAAAAAZ0/CzF9c1sOahc/s800/Picture%2071.jpg]]
+<br>_Figur 3: Portalens startsida_
+
+Under startsidan finns det inga fristående applikationer, utan den består av ett antal portlets innehållandes information riktad direkt till användaren. Startsidan kan ses som en anslagstavla som informerar användaren om vad som är nytt, vilka uppdateringar som har gjorts och så vidare. Användaren skall på ett ögonblick få helhetssyn både av sitt arbete och av sin roll som anställd. I viss utsträckning skall användaren även kunna agera på informationen.
+
+### Mitt jobb 
+
+<br>[[http://lh5.ggpht.com/_mHREyZKezxI/Sp-fSzpa1lI/AAAAAAAAAZ4/UTSjctsj4q0/s800/Picture%2072.jpg]]
+<br>_Figur 4: Mitt jobb_
+
+Under �?Mitt jobb�? finns funktioner som har med det egen administrativa jobbet att göra som används i stort sett dagligen både i användarens yrkesroll och i användarens roll som anställd. Exempel är den egna kalendern, kontakter samt dokument. 
+
+### Användarberoende system 
+
+<br>[[http://lh3.ggpht.com/_mHREyZKezxI/Sp-fTFozaFI/AAAAAAAAAZ8/awgkO_GS6jU/s800/Picture%2073.jpg]]
+<br>_Figur 5: Användarberoende system i Portalen_
+
+Vad som finns under användaroberoende system beror, som det låter, på vem användaren är. Här placeras de applikationer som användaren behöver i sin yrkesroll. Exempel är journalsystem väsentligt för en läkare och sjuksköterska, medan ett system som hanterar diktat är viktigt för en läkarsekreterare.
+Notera att det som placeras här skall vara något som användaren brukar flera gånger per dag. Övriga applikationer borde hanteras som externa länkar. 
+
+### Hitta 
+
+<br>[[http://lh4.ggpht.com/_mHREyZKezxI/Sp-fTWwH_xI/AAAAAAAAAaA/WjQh9NCcozE/s800/Picture%2074.jpg]]
+<br>_Figur 6: Under Hitta i Portalen_
+
+Under �?Hitta�? finns sökfunktionen. Är det så att användaren behöver söka bland den information som finns i applikationen som skall utvecklas, kan detta föras in som ett sökområde. Ett sökområde är en grupp av information som användaren kan söka på samt även sortera sin träfflista utifrån (se sökområden under [beteenden och funktioner](http://code.google.com/p/oppna-program-portalramverk/wiki/GenerellaDesignriktlinjerBeteendeoFunktioner)).
+
+### Egna inställningar 
+
+<br>[[http://lh5.ggpht.com/_mHREyZKezxI/Sp-fTz7yL3I/AAAAAAAAAaE/b6GyynU3KZQ/s800/Picture%2075.jpg]]
+<br>_Figur 7: Egna inställningar_
+
+Under �?Egna inställningar�? finns de inställningar som användaren kan göra om sig själv, både gällande kontaktinformation och sin profil. Vidare kan användaren även anpassa startsidan efter hennes egna preferenser.
+
+## Ramverket 
+Ramverket erbjuder 4 byggstenar: 
+ * Integrerad applikation – en samling av informationer och funktioner som presenteras i helfönster. En integrerad applikation omfattar stöd för att hantera de tjänster och den information som efterfrågas inom ett avgränsat och specialiserat verksamhetsområde.
+ * Modal dialog  – ett �?tittfönster�? mot en avgränsad mängd information som ger detaljer till något som presenterats översiktligt i ramverket. 
+ * Portlet – den generella byggstenen som innefattar en samling av informationer och funktioner som kan grupperas logiskt. En samling av portlets bygger upp varje sida i ramverket. En samling av portlets bygger även upp en integrerad applikation.  
+ * Fristående applikation – en fristående applikation med förmåga att visa sig i ett webbfönster.
+
+För de funktioner som är så pass omfattande att de inte går att utforma till en modal dialog eller en portlet skall antingen utformas som en integrerad eller fristående applikation. I de fall då applikationen är nödvändig för att användaren skall få en överblick av sitt arbete samt att kunna utföra de mest relevanta uppgifterna borde integreras direkt i Portalen. Exempel på detta är e-postprogram och användarens egen kalender. Läs mer om hur applikationer i Portalen utformas i [avsnitt Integrerad applikation](http://code.google.com/p/oppna-program-portalramverk/wiki/GenerellaDesignriktlinjerIntegreradApplikation). I de fall då applikationen inte är nödvändig för att användaren skall få en överblick av sitt arbete eller för att kunna utföra de mest relevanta uppgifterna skall snarare utformas som en fristående applikation. Läs mer om hur fristående applikationer utformas i [http://code.google.com/p/oppna-program-portalramverk/wiki/GenerellaDesignriktlinjerFristandeApplikation avsnitt Fristående applikation].
+Det finns två olika typer av modala dialoger. För det första finns det modala dialoger för att lägga till eller redigera information som �?bor�? i Portalen. Den andra typen av modal dialog är då mer detaljerad information presenteras om något som finns i ett externt system. Ett exempel på detta är listan med �?Mina uppgifter�? där ett antal poster presenteras. Posterna kan härstamma från fristående applikationer och vill användaren läsa mer om en sådan post öppnas den detaljerade informationen i en modal dialog. Läs mer om hur modala dialoger utformas i [avsnitt Modal dialog](http://code.google.com/p/oppna-program-portalramverk/wiki/GenerellaDesignriktlinjerModalDialog).
+En portlet används för att visa information från applikationer, både fristående samt de applikationer som finns integrerade direkt i Portalen. Användaren kan klicka på en post i en portlet öppna en modal dialog med informationen. Om behov finns, kan användaren även öppna den fristående applikationen från en portlet. Läs mer om hur portlet utformas i [avsnitt Portlet](http://code.google.com/p/oppna-program-portalramverk/wiki/GenerellaDesignriktlinjerPortlet).
+
+
+<br><br>
+*Innehållsförteckning* (återfinns längst ner på varje sida)
+ 1. [Introduktion till interaktionsdesign för portalramverket](http://code.google.com/p/oppna-program-portalramverk/wiki/DesignriktlinjerAnvandargranssnitt)
+ 1. Generella designriktlinjer: Portalramverket
+ 1. [Generella designriktlinjer: Integrerad applikation](http://code.google.com/p/oppna-program-portalramverk/wiki/GenerellaDesignriktlinjerIntegreradApplikation?ts#1251969401&updated#GenerellaDesignriktlinjerIntegreradApplikation)
+ 1. [Generella designriktlinjer: Modal dialog](http://code.google.com/p/oppna-program-portalramverk/wiki/GenerellaDesignriktlinjerModalDialog?ts#1251969439&updated#GenerellaDesignriktlinjerModalDialog)
+ 1. [Generella designriktlinjer: Portlet](http://code.google.com/p/oppna-program-portalramverk/wiki/GenerellaDesignriktlinjerPortlet?ts#1251969476&updated#GenerellaDesignriktlinjerPortlet)
+ 1. [Generella designriktlinjer: Fristående applikation](http://code.google.com/p/oppna-program-portalramverk/wiki/GenerellaDesignriktlinjerFristandeApplikation?ts#1251969550&updated#GenerellaDesignriktlinjerFristandeApplikation)
+ 1. [Generella designriktlinjer: Beteenden och funktioner](http://code.google.com/p/oppna-program-portalramverk/wiki/GenerellaDesignriktlinjerBeteendeoFunktioner?ts#1251969604&updated#GenerellaDesignriktlinjerBeteendeoFunktioner)
+ 1. [Generella designriktlinjer: Byggstenar](http://code.google.com/p/oppna-program-portalramverk/wiki/GenerellaDesignriktlinjerByggstenar?ts#1251969727&updated#GenerellaDesignriktlinjerByggstenar)
+ 1. [Generella designriktlinjer: Visuell återkoppling](http://code.google.com/p/oppna-program-portalramverk/wiki/GenerellaDesignriktlinjerVisuellAterkoppling?ts#1251969771&updated#GenerellaDesignriktlinjerVisuellAterkoppling)
+ 1. [Generella designriktlinjer: Grafisk form](http://code.google.com/p/oppna-program-portalramverk/wiki/GenerellaDesignriktlinjerGrafiskForm?ts#1251969808&updated#GenerellaDesignriktlinjerGrafiskForm)
+ 1. [Tillämpade designriktlinjer, Bättre koll på jobbet](http://code.google.com/p/oppna-program-portalramverk/wiki/TillampadeDesignriktlinjerBattreKollPaJobbet?ts#1251969900&updated#TillampadeDesignriktlinjerBattreKollPaJobbet)
+ 1. [Tillämpade designriktlinjer, Bättre koll på jobbet: Förväntade effekter och målgrupper](http://code.google.com/p/oppna-program-portalramverk/wiki/InteraktionsdesignForvantadeEffekter)
+ 1. [Tillämpade designriktlinjer, Bättre koll på jobbet: Principdesign](http://code.google.com/p/oppna-program-portalramverk/wiki/InteraktionsdesignPrincipdesign)
+ 1. [Tillämpade designriktlinjer, Bättre koll på jobbet: Innehåll](http://code.google.com/p/oppna-program-portalramverk/wiki/InteraktionsdesignInnehall)
+ 1. [Tillämpade designriktlinjer, Bättre koll på jobbet: Beteenden och funktioner](http://code.google.com/p/oppna-program-portalramverk/wiki/InteraktionsdesignBeteendeFunktioner)
+ 1. [Tillämpade designriktlinjer, Bättre koll på jobbet: Detaljdesign](http://code.google.com/p/oppna-program-portalramverk/wiki/InteraktionsdesignDetaljdesign)
+ 1. [Tillämpade designriktlinjer, Bättre koll på jobbet: Ännu inte utrett (ej uppdaterad)](http://code.google.com/p/oppna-program-portalramverk/wiki/AnnuInteUtrett?ts#1251892328&updated#AnnuInteUtrett)
+ 1. [Tillämpade designriktlinjer, Bättre koll på jobbet - Kunskapsstöd: Detaljdesign](http://code.google.com/p/oppna-program-portalramverk/wiki/Kunskapsstod)
+ 1. [Bilaga 1: Informationsstyrning](http://code.google.com/p/oppna-program-portalramverk/wiki/GenerellaDesignriktlinjerBilaga1Informationsstyrning)
+ 1. [Bilaga 2: Att utforma](http://code.google.com/p/oppna-program-portalramverk/wiki/GenerellaDesignriktlinjerBilaga2AttUtforma)
+ 1. [Bilaga 3: Exempelprojekt evenemangskalendern](http://code.google.com/p/oppna-program-portalramverk/wiki/GenerellaDesignriktlinjerBilaga3ExempelProjektEvenemangskalendern)
