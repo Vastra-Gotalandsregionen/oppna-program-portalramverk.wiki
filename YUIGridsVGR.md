@@ -1,13 +1,13 @@
 
 
 
-Yahoo!s CSS-ramverk YUI Grids CSS (/css/grids-min.css) anv?nds f?r att skapa de olika layouterna. Det ?r ett flexibelt ramverk som ger m?jlighet att skapa m?ngder med olika layouter. H?r begr?nsar vi oss dock till fem varianter, beskrivna nedan.
+Yahoo!s CSS-ramverk YUI Grids CSS (/css/grids-min.css) används för att skapa de olika layouterna. Det är ett flexibelt ramverk som ger möjlighet att skapa mängder med olika layouter. Här begränsar vi oss dock till fem varianter, beskrivna nedan.
 
-Mallfilerna best?r av HTML-strukturen som kr?vs samt dummyinneh?ll f?r att man ska se hur de olika blocken renderas p? sidan. Allt som b?rjar med `<!-- Inserted by portlet -->` och avslutas med `<!-- /Inserted by portlet -->` kommer att ers?ttas med portlets.
+Mallfilerna består av HTML-strukturen som krävs samt dummyinnehåll för att man ska se hur de olika blocken renderas på sidan. Allt som börjar med `<!-- Inserted by portlet -->` och avslutas med `<!-- /Inserted by portlet -->` kommer att ersättas med portlets.
 
-Den HTML som ?ndras finns i `div#bd`. B?de struktur och klasser kan skilja sig ?t.
+Den HTML som ändras finns i `div#bd`. Både struktur och klasser kan skilja sig åt.
 
-Exempel p? respektive layout med realistiskt inneh?ll finns i den uppladdade k?llkoden i katalogen "prototyp". Ladda den genom att ?ppna filen `index.html` i en webbl?sare. Ange sedan ett anv?ndarnamn, till exempel "annie", f?r att "logga in".
+Exempel på respektive layout med realistiskt innehåll finns i den uppladdade källkoden i katalogen "prototyp". Ladda den genom att öppna filen `index.html` i en webbläsare. Ange sedan ett användarnamn, till exempel "annie", för att "logga in".
 
 ##Layout 1: Enspalt, fullbredd
 
@@ -15,7 +15,7 @@ Exempel p? respektive layout med realistiskt inneh?ll finns i den uppladdade k?l
 layout-1.html
 
 ###Exempel i prototyp
-Inga f?r n?rvarande
+Inga för närvarande
 
 ###HTML-struktur
 
@@ -27,7 +27,7 @@ Inga f?r n?rvarande
                 CONTENT
     
 
-##Layout 2: 2-spalt, h?gerspalt har fast bredd
+##Layout 2: 2-spalt, högerspalt har fast bredd
 
 ###Mall
 layout-2.html
@@ -39,7 +39,7 @@ layout-2.html
 
 ###HTML-struktur 
 
-    <!-- 100% bredd med 10px horisontell marginal. H?gerspalt 240px fast bredd. -->
+    <!-- 100% bredd med 10px horisontell marginal. Högerspalt 240px fast bredd. -->
     div#doc3.yui-t5
         div.hd
         div.bd
@@ -50,7 +50,7 @@ layout-2.html
                 CONTENT
     
 
-##Layout 3: 2 + 1 spalter, huvudspalterna har samma bredd, h?gerspalt har fast bredd
+##Layout 3: 2 + 1 spalter, huvudspalterna har samma bredd, högerspalt har fast bredd
 
 ###Mall
 layout-3.html
@@ -61,7 +61,7 @@ layout-3.html
 
 ###HTML-struktur 
 
-    <!-- 100% bredd med 10px horisontell marginal. H?gerspalt 240px fast bredd. -->
+    <!-- 100% bredd med 10px horisontell marginal. Högerspalt 240px fast bredd. -->
     div#doc3.yui-t5
         div.hd
         div.bd
@@ -76,7 +76,7 @@ layout-3.html
                 CONTENT
     
 
-##Layout 4: 2 + 1 spalter, huvudspalter har en rad + 2 lika breda underspalter, h?gerspalt har fast bredd
+##Layout 4: 2 + 1 spalter, huvudspalter har en rad + 2 lika breda underspalter, högerspalt har fast bredd
 
 ###Mall
 layout-4.html
@@ -87,7 +87,7 @@ layout-4.html
 
 ###HTML-struktur 
 
-    <!-- 100% bredd med 10px horisontell marginal. H?gerspalt 240px fast bredd. -->
+    <!-- 100% bredd med 10px horisontell marginal. Högerspalt 240px fast bredd. -->
     div#doc3.yui-t5
         div.hd
         div.bd
@@ -103,7 +103,7 @@ layout-4.html
                 CONTENT
     
 
-##Layout 5: 2 + 1 spalter, huvudspalternas bredder ?r f?rdelade 1/4 + 3/4, h?gerspalt har fast bredd
+##Layout 5: 2 + 1 spalter, huvudspalternas bredder är fördelade 1/4 + 3/4, högerspalt har fast bredd
 
 ###Mall
 layout-5.html
@@ -114,7 +114,7 @@ layout-5.html
 
 ###HTML-struktur 
 
-    <!-- 100% bredd med 10px horisontell marginal. H?gerspalt 240px fast bredd. -->
+    <!-- 100% bredd med 10px horisontell marginal. Högerspalt 240px fast bredd. -->
     div#doc3.yui-t5
         div.hd
         div.bd
